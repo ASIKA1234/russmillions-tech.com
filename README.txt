@@ -19,7 +19,7 @@ FILES
 
 BEFORE HOSTING
   1. Replace the LinkedIn placeholder in index.html with your profile URL.
-  2. Add your CV as static/jafari.pdf (the About button links to static/jafari.pdf).
+  2. Add your CV as jafari.pdf beside index.html.
   3. Keep AW.jpeg, gra2.jpg, 12.jpeg and bb.jpeg beside index.html, or update their image paths.
   4. Check your WhatsApp number in index.html.
   5. Host the site over HTTPS; mobile PWA installation requires a secure connection.

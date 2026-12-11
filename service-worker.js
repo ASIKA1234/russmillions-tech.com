@@ -1,4 +1,4 @@
-var CACHE_NAME = "jafari-pwa-v2";
+var CACHE_NAME = "jafari-pwa-v3";
 var APP_FILES = [
   "./",
   "./index.html",
@@ -11,7 +11,7 @@ var APP_FILES = [
   "./gra2.jpg",
   "./12.jpeg",
   "./bb.jpeg",
-  "./static/jafari.pdf"
+  "./jafari.pdf"
 ];
 
 self.addEventListener("install", function (event) {

@@ -8,10 +8,10 @@ Open index.html in a browser to preview. To serve it locally, run:
 Then visit http://127.0.0.1:8000.
 
 FILES
-  index.html        Portfolio landing page and all sections
+  index.html        Portfolio landing page, embedded CSS and JavaScript
   privacy.html      Privacy policy
-  css/style.css     Dark theme, responsive layout and #FACC15 accent
-  js/main.js        Mobile navigation, local password checker, contact form and PWA install
+  style.css         Standalone copy of the embedded styles
+  main.js           Standalone copy of the embedded scripts
   manifest.webmanifest   Installable app metadata (name: Jafari)
   service-worker.js      Offline cache for the site
   assets/           Favicon and 192px/512px app icons
@@ -21,7 +21,7 @@ BEFORE HOSTING
   1. Replace the LinkedIn placeholder in index.html with your profile URL.
   2. Add your CV as static/jafari.pdf (the About button links to static/jafari.pdf).
   3. Keep AW.jpeg, gra2.jpg, 12.jpeg and bb.jpeg beside index.html, or update their image paths.
-  4. Check your WhatsApp number in index.html and js/main.js.
+  4. Check your WhatsApp number in index.html.
   5. Host the site over HTTPS; mobile PWA installation requires a secure connection.
   6. Upload the files while preserving the folder structure.
 

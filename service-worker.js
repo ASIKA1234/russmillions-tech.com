@@ -1,11 +1,9 @@
-var CACHE_NAME = "jafari-pwa-v1";
+var CACHE_NAME = "jafari-pwa-v2";
 var APP_FILES = [
   "./",
   "./index.html",
   "./privacy.html",
   "./manifest.webmanifest",
-  "./css/style.css",
-  "./js/main.js",
   "./assets/favicon.svg",
   "./assets/pwa-192.png",
   "./assets/pwa-512.png",
